@@ -47,3 +47,6 @@ For support, please reach out to:
 - Contact us: [Codescandy](https://codescandy.com/contact-us/)
 
 We are here to help you with any questions or issues you may have!
+ 
+# stock_management
+
